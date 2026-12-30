@@ -1,2 +1,5 @@
-# NumPy-Numerical-Python-
-NumPy from basics to advanced concepts, including array creation, indexing, slicing, reshaping, broadcasting, mathematical operations, Boolean masking, and image processing using Python NumPy.
+# NumPy
+
+This repository documents my learning journey with NumPy, where I explore numerical computing, work with arrays, and practice different operations through hands-on examples.
+
+Continuously learning and improving my Python skills.
